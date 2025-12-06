@@ -1,1 +1,1 @@
-Welcome to the rrfsexps wiki!
+[FILENAME_PATTERN for GFS GEFS RAP RRFSv1](https://github.com/RRFSx/rrfsexps/wiki/FILENAME_PATTERN--for-GFS-GEFS-RAP-RRFSv1)
