@@ -18,4 +18,4 @@ export IC_EXTRN_MDL_FILENAME_PATTERN="rap.@Y@m@d/rap.t@Hz.wrfnatf^HH^.grib2"
 export IC_EXTRN_MDL_FILENAME_PATTERN="rrfs.@Y@m@d/@H/rrfs.t@Hz.natlev.3km.f^HHH^.na.grib2"
 # export IC_EXTRN_MDL_FILENAME_PATTERN_B=""  # or remove PATTERN_B
 ```
-## RRFS RETRO_PERIOD="2025111900-2025111900
+#### RRFS RETRO_PERIOD="2025111900-2025111900" and change `IC_EXTRN_MDL_BASEDIR` to Nov2025
